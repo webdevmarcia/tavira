@@ -4,7 +4,7 @@
 // =======================================
 
 // Período das tarefas atuais (aparece no topo da página Tarefas)
-export const periodoTarefas = "8 a 13 de dezembro";
+export const periodoTarefas = "15 a 20 de dezembro";
 
 export const empregados = [
   {
@@ -13,15 +13,15 @@ export const empregados = [
   },
   {
     nome: "Carolina", cor: "#facc15", diurno: "10:00 - 15:30", noturno: "18:30 - 23:00", direto: false,
-    tarefas: ["Couvert e sobremesas", "Apoiar as salas", "Limpar os aparadores (quinta)", "Guardanapos (tarde)", "Lavar mesas e cadeiras da sala de vidro (domingo)"],
+    tarefas: ["Couvert e sobremesas", "Apoiar as salas, se possível", "Limpar o balcão", "Fornecer águas e sumos", "Limpar a arca dos gelados e sobremesas"],
   },
   {
     nome: "João", cor: "#DC143C", diurno: "10:00 - 15:30", noturno: "—", direto: false,
-    tarefas: ["Barris lá fora", "Reposição de manhã", "Lavar os caixotes (quinta)", "Limpar a garrafeira (quarta)", "Montar a sala de vidro"],
+    tarefas: ["Barris lá fora", "Montar a sala de vidro", "Limpar os vidros", "Reposição à tarde", "Limpar o telhado (quarta ou quinta)"],
   },
   {
     nome: "Ludmila", cor: "#87CEFA", diurno: "11:00 - 20:30", noturno: "—", direto: true,
-    tarefas: ["Limpar por cima dos frigoríficos", "Lavar o chão à tarde", "Limpar a casinha (quarta)", "Limpar vidros e ecrãs", "Casas de banho"],
+    tarefas: ["Lavar os panos", "Limpar a área da copa (quarta)", "Limpar o segundo andar (quinta)", "Arrumar os guardanapos/sacos no armazém", "Limpar mesas e cadeiras (domingo)"],
   },
   {
     nome: "Márcia", cor: "#DA70D6", diurno: "11:00 - 23:30", noturno: "—", direto: true,
@@ -29,19 +29,19 @@ export const empregados = [
   },
   {
     nome: "Niki", cor: "#14b8a6", diurno: "10:30 - 16:00", noturno: "19:00 - 23:30", direto: false,
-    tarefas: ["Colocar os panos em água e lixívia", "Limpar a área da copa (quarta)", "Limpar o segundo andar (quinta)", "Arrumar os guardanapos/sacos no armazém", "Lavar mesas e cadeiras da sala de dentro (domingo)"],
+    tarefas: ["Casas de banho", "Limpar a casinha (quarta)", "Limpar os vidros", "Limpar os aparadores (quinta)", "Limpar o aquário"],
   },
   {
     nome: "Osmar", cor: "#FFA500", diurno: "10:00 - 15:30", noturno: "18:30 - 23:00", direto: false,
-    tarefas: ["Reposição à tarde", "Barris lá dentro", "Lixo à noite", "Limpar o telhado (quinta)", "Montar a sala de vidro"],
+    tarefas: ["Barris lá dentro", "Reposição de manhã", "Lavar os caixotes (quinta)", "Limpar a garrafeira (quarta)", "Lixo à noite"],
   },
   {
     nome: "Patrícia", cor: "#FA8072", diurno: "10:30 - 16:00", noturno: "19:00 - 23:30", direto: false,
-    tarefas: ["Lavar os copos", "Lavar o chão de manhã", "Limpar o aquário", "Lavar mesas e cadeiras da sala de dentro (domingo)", "Limpeza geral no bar (quarta)"],
+    tarefas: ["Lavar os copos", "Fornecer bebidas", "Limpeza geral no bar (quarta)", "Limpar as prateleiras do bar", "Limpar as arcas e frigoríficos do bar"],
   },
   {
     nome: "Valéria", cor: "#a855f7", diurno: "—", noturno: "19:30 - fecho", direto: false,
-    tarefas: ["Limpar as cadeiras de bebé", "Menus, frapés e galheteiros", "Reposição à noite", "Limpar mesas e cadeiras da sala de vidro (domingo)", "Montar a sala de vidro à noite"],
+    tarefas: ["Limpar as cadeiras de bebé", "Menus, frapés e galheteiros", "Reposição à noite", "Limpar mesas e cadeiras da sala de vidro (domingo)", "Organizar a sala de vidro à noite"],
   },
 ];
 
