@@ -4,7 +4,7 @@
 // =======================================
 
 // Período das tarefas atuais (aparece no topo da página Tarefas)
-export const periodoTarefas = "15 a 20 de dezembro";
+export const periodoTarefas = "22 a 27 de dezembro";
 
 export const empregados = [
   {
@@ -16,24 +16,28 @@ export const empregados = [
     tarefas: ["Couvert e sobremesas", "Apoiar as salas, se possível", "Limpar o balcão", "Fornecer águas e sumos", "Limpar a arca dos gelados e sobremesas"],
   },
   {
+    nome: "Emanuel", cor: "#4169E1", diurno: "11:30 - 19:30", noturno: "—", direto: true,
+    tarefas: ["Talheres à tarde", "Apoio a montar as salas", "Limpar o aquário"],
+  },
+  {
     nome: "João", cor: "#DC143C", diurno: "10:00 - 15:30", noturno: "—", direto: false,
-    tarefas: ["Barris lá fora", "Montar a sala de vidro", "Limpar os vidros", "Reposição à tarde", "Limpar o telhado (quarta ou quinta)"],
+    tarefas: ["Limpar a garrafeira (sexta de manhã)", "Montar a sala de vidro", "Reposição à tarde", "Lavar os caixotes (sexta à tarde)"],
   },
   {
     nome: "Ludmila", cor: "#87CEFA", diurno: "11:00 - 20:30", noturno: "—", direto: true,
-    tarefas: ["Lavar os panos", "Limpar a área da copa (quarta)", "Limpar o segundo andar (quinta)", "Arrumar os guardanapos/sacos no armazém", "Limpar mesas e cadeiras (domingo)"],
+    tarefas: ["Casas de banho", "Limpar a casinha (quarta)", "Limpar os vidros", "Limpar os aparadores (quinta)"],
   },
   {
     nome: "Márcia", cor: "#DA70D6", diurno: "11:00 - 23:30", noturno: "—", direto: true,
-    tarefas: ["Ver reservas", "Montra (manhã e noite)", "Limpar a fossa (quarta)", "Talheres à tarde", "Esfregar o chão (quinta)"],
+    tarefas: ["Ver reservas", "Montra (manhã e noite)", "Limpar a fossa (quarta)", "Talheres à tarde", "Esfregar o chão (quinta)", "Lavar os panos"],
   },
   {
     nome: "Niki", cor: "#14b8a6", diurno: "10:30 - 16:00", noturno: "19:00 - 23:30", direto: false,
-    tarefas: ["Casas de banho", "Limpar a casinha (quarta)", "Limpar os vidros", "Limpar os aparadores (quinta)", "Limpar o aquário"],
+    tarefas: ["Limpar a área da copa (quarta)", "Limpar o segundo andar (quinta)", "Arrumar os guardanapos/sacos no armazém", "Limpar mesas e cadeiras (domingo)", "Lavar o chão"],
   },
   {
     nome: "Osmar", cor: "#FFA500", diurno: "10:00 - 15:30", noturno: "18:30 - 23:00", direto: false,
-    tarefas: ["Barris lá dentro", "Reposição de manhã", "Lavar os caixotes (quinta)", "Limpar a garrafeira (quarta)", "Lixo à noite"],
+    tarefas: ["Barris lá fora", "Barris lá dentro", "Reposição de manhã", "Montar a sala de vidro de manhã", "Lixo à noite"],
   },
   {
     nome: "Patrícia", cor: "#FA8072", diurno: "10:30 - 16:00", noturno: "19:00 - 23:30", direto: false,
