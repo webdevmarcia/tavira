@@ -74,3 +74,27 @@ export const regras = [
     ],
   },
 ];
+
+// =======================================
+// TACHOS DE 3 — preço do tacho para 3 pessoas
+// =======================================
+export const tachosDe3 = [
+  { prato: "Caldeirada à Setubalense", nota: "Por encomenda", preco: "58,50€" },
+  { prato: "Feijoada de Gambas", preco: "43,50€" },
+  { prato: "Arroz / Massinha de Corvina", preco: "49,50€" },
+  { prato: "Arroz / Massinha de Sapateira", preco: "61,50€" },
+  { prato: "Arroz de Marisco", preco: "66,50€" },
+  { prato: "Arroz / Massinha de Tamboril", preco: "55,50€" },
+  { prato: "Ensopado de Tamboril", preco: "46,50€" },
+  { prato: "Arroz de Polvo", preco: "49,50€" },
+  { prato: "Arroz / Massinha de Garoupa", preco: "60,50€" },
+  { prato: "Arroz / Massinha de Lagosta", preco: "72,50€" },
+  { prato: "Arroz / Massinha de Camarão", preco: "45,50€" },
+  { prato: "Arroz de Lingueirão", preco: "58,50€" },
+  { prato: "Arroz de Ovas", preco: "58,50€" },
+  { prato: "Açorda de Camarão", preco: "45,50€" },
+  { prato: "Cataplana de Marisco", preco: "100,50€" },
+  { prato: "Cataplana de Marisco com Camarão Tigre", preco: "123,50€" },
+  { prato: "Cataplana de Corvina", preco: "75,50€" },
+  { prato: "Cataplana de Garoupa", preco: "87,50€" },
+];

@@ -42,7 +42,7 @@ export default function Header() {
 export function BarraInferior() {
   return (
     <nav className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-neutral-200 fundo-seguro">
-      <ul className="grid grid-cols-5">
+      <ul className="grid grid-cols-6">
         {paginas.map((p) => (
           <li key={p.para}>
             <NavLink
@@ -56,10 +56,10 @@ export function BarraInferior() {
             >
               {({ isActive }) => (
                 <>
-                  <span className={`px-4 py-1 rounded-full transition ${isActive ? "bg-amber-300" : ""}`}>
+                  <span className={`px-3 py-1 rounded-full transition ${isActive ? "bg-amber-300" : ""}`}>
                     <Icone nome={p.icone} className="w-5 h-5" />
                   </span>
-                  {p.nome}
+                  {p.curto || p.nome}
                 </>
               )}
             </NavLink>

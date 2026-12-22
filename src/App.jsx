@@ -10,6 +10,7 @@ import Empregados from "./sections/Empregados";
 import Tarefas from "./sections/Tarefas";
 import Formacao from "./sections/Formacao";
 import Regras from "./sections/Regras";
+import Tachos from "./sections/Tachos";
 import { EuProvider } from "./lib/eu";
 import "./index.css";
 
@@ -29,6 +30,7 @@ function Conteudo() {
         <Route path="/equipa" element={<Empregados />} />
         <Route path="/tarefas" element={<Tarefas />} />
         <Route path="/formacao" element={<Formacao />} />
+        <Route path="/tachos" element={<Tachos />} />
         <Route path="/regras" element={<Regras />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

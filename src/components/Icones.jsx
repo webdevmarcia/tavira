@@ -53,6 +53,7 @@ const caminhos = {
       <path d="m20 20-4.4-4.4" />
     </>
   ),
+  tacho: <path d="M3 10h18M5 10v6.5A3.5 3.5 0 0 0 8.5 20h7a3.5 3.5 0 0 0 3.5-3.5V10M9 10V8.5a3 3 0 0 1 6 0V10M2 12.5h3M19 12.5h3" />,
   check: <path d="m5 12.5 4.5 4.5L19 7.5" />,
   mais: <path d="M12 5v14M5 12h14" />,
   fechar: <path d="M6 6l12 12M18 6 6 18" />,
